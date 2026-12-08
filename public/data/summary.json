@@ -1,18 +1,18 @@
 {
   "currentPeriod": "",
-  "lastCutoffVersion": "23.6",
-  "releasesSinceCutoff": 9,
-  "avgPRsSinceCutoff": 336,
-  "avgContributorsSinceCutoff": 64,
-  "avgNewContributorsSinceCutoff": 8,
-  "totalPRsSinceCutoff": 3020,
-  "uniqueContributorsSinceCutoff": 213,
-  "uniqueNewContributorsSinceCutoff": 75,
+  "lastCutoffVersion": "24.3",
+  "releasesSinceCutoff": 2,
+  "avgPRsSinceCutoff": 373,
+  "avgContributorsSinceCutoff": 78,
+  "avgNewContributorsSinceCutoff": 12,
+  "totalPRsSinceCutoff": 746,
+  "uniqueContributorsSinceCutoff": 109,
+  "uniqueNewContributorsSinceCutoff": 24,
   "avgPRsTotal": 150,
   "avgContributorsTotal": 51,
   "avgNewContributorsTotal": 5,
   "latestRelease": "24.5",
   "oldestRelease": "1.0",
   "totalReleases": 215,
-  "lastUpdated": "2026-12-08T04:02:09.698Z"
+  "lastUpdated": "2026-12-08T04:23:40.013Z"
 }

@@ -1,5 +1,12 @@
 [
   {
+    "wpVersion": "7.2",
+    "beta1Date": "2026-10-20",
+    "stableDate": "2026-12-08",
+    "lastGBVersion": "24.3",
+    "gbVersionRange": "23.7-24.3"
+  },
+  {
     "wpVersion": "7.1",
     "beta1Date": "2026-07-15",
     "stableDate": "2026-08-19",
