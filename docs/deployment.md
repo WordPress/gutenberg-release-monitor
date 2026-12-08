@@ -122,7 +122,7 @@ Deploys to GitHub Pages:
 
 ### Contributor Aggregate Modes
 
-- **auto**: Process only releases without existing aggregates
+- **auto**: Process releases without aggregates, or whose aggregates no longer match the contributor count (e.g. after a patch release)
 - **skip**: Skip contributor processing entirely
 - **force-all**: Reprocess all releases (slow, use sparingly)
 

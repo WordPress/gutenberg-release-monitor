@@ -90,6 +90,30 @@ export function collectContributorUsernames( releases: Release[] ): string[] {
 	return [ ...contributors ];
 }
 
+function sumBreakdownValues( breakdown: Record< string, number > ): number {
+	return Object.values( breakdown ).reduce( ( sum, count ) => sum + count, 0 );
+}
+
+/**
+ * Whether stored aggregates no longer match the contributor count, e.g. after
+ * a patch release added contributors to an already aggregated minor version.
+ */
+export function hasStaleContributorAggregates(
+	contributors: number,
+	aggregates:
+		| Pick< ReleaseContributorAggregates, 'sponsorBreakdown' | 'countryBreakdown' >
+		| undefined
+): boolean {
+	if ( ! aggregates ) {
+		return false;
+	}
+
+	return (
+		sumBreakdownValues( aggregates.sponsorBreakdown ) !== contributors ||
+		sumBreakdownValues( aggregates.countryBreakdown ) !== contributors
+	);
+}
+
 /**
  * Sort breakdown by value (descending), but keep "Unknown" at end.
  */

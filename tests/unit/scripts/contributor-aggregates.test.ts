@@ -7,6 +7,7 @@ import {
   computeWPVersionContributorAggregates,
   getAffectedWPVersions,
   getReleasesForWPVersion,
+  hasStaleContributorAggregates,
 } from '../../../scripts/utils/contributor-aggregates.js';
 
 function createRelease(
@@ -130,5 +131,38 @@ describe('WP cycle targeting helpers', () => {
       'alice',
       'bob',
     ]);
+  });
+});
+
+describe('hasStaleContributorAggregates', () => {
+  it('returns false without aggregates', () => {
+    expect(hasStaleContributorAggregates(56, undefined)).toBe(false);
+  });
+
+  it('returns false when both breakdowns match the contributor count', () => {
+    expect(
+      hasStaleContributorAggregates(3, {
+        sponsorBreakdown: { Automattic: 2, Unknown: 1 },
+        countryBreakdown: { Spain: 3 },
+      })
+    ).toBe(false);
+  });
+
+  it('returns true when a patch release added contributors after aggregation', () => {
+    expect(
+      hasStaleContributorAggregates(56, {
+        sponsorBreakdown: { Automattic: 34, Unknown: 16 },
+        countryBreakdown: { Spain: 50 },
+      })
+    ).toBe(true);
+  });
+
+  it('returns true when only one breakdown is off', () => {
+    expect(
+      hasStaleContributorAggregates(3, {
+        sponsorBreakdown: { Automattic: 3 },
+        countryBreakdown: { Spain: 2 },
+      })
+    ).toBe(true);
   });
 });

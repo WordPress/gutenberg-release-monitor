@@ -35,6 +35,7 @@ import {
 	getAffectedWPVersions,
 	getGBRangeForWPVersion,
 	getReleasesForWPVersion,
+	hasStaleContributorAggregates,
 } from './utils/contributor-aggregates.js';
 import type { Release } from './types.js';
 import type { NormalizedRelease } from '../src/data/normalized.js';
@@ -82,22 +83,6 @@ function getArgs(): ComputeArgs {
 		dryRun: values[ 'dry-run' ] as boolean,
 		verbose: values.verbose as boolean,
 	};
-}
-
-function sumBreakdownValues( breakdown: Record< string, number > | undefined ): number {
-	return Object.values( breakdown || {} ).reduce( ( sum, count ) => sum + count, 0 );
-}
-
-function cycleNeedsContributorAggregateRefresh( cycle: NormalizedRelease ): boolean {
-	const aggregates = cycle.contributorAggregates;
-	if ( ! aggregates ) {
-		return false;
-	}
-
-	return (
-		sumBreakdownValues( aggregates.sponsorBreakdown ) !== cycle.contributors ||
-		sumBreakdownValues( aggregates.countryBreakdown ) !== cycle.contributors
-	);
 }
 
 async function main(): Promise< void > {
@@ -178,7 +163,11 @@ async function main(): Promise< void > {
 	// Find releases needing GB-level aggregation
 	const needsGBAggregation = args.force
 		? targetReleases
-		: targetReleases.filter( ( r ) => ! r.contributorAggregates );
+		: targetReleases.filter(
+				( r ) =>
+					! r.contributorAggregates ||
+					hasStaleContributorAggregates( r.contributors, r.contributorAggregates )
+			);
 
 	const targetWPVersions = new Set< string >( explicitWPVersions );
 	for ( const wpVersion of getAffectedWPVersions( needsGBAggregation, wpSchedule ) ) {
@@ -187,7 +176,7 @@ async function main(): Promise< void > {
 	if ( existsSync( WP_STATS_PATH ) ) {
 		const wpVersionData = JSON.parse( readFileSync( WP_STATS_PATH, 'utf-8' ) ) as NormalizedRelease[];
 		for ( const cycle of wpVersionData ) {
-			if ( cycleNeedsContributorAggregateRefresh( cycle ) ) {
+			if ( hasStaleContributorAggregates( cycle.contributors, cycle.contributorAggregates ) ) {
 				targetWPVersions.add( cycle.version );
 			}
 		}
