@@ -1041,6 +1041,14 @@
       "createdAt": "2026-06-25T18:34:02.951Z",
       "updatedAt": "2026-06-25T18:34:02.951Z"
     },
+    "b57e6c30643eaf6a3d5211482c723732ffacb1dba5d93b9b17d91dc7263e5e9a": {
+      "country": "Rwanda",
+      "confidence": "high",
+      "method": "api",
+      "status": "resolved",
+      "createdAt": "2026-12-10T09:05:38.287Z",
+      "updatedAt": "2026-12-10T09:05:38.287Z"
+    },
     "b5c34e44e9d8fd4c9544e797d9bbf6d3f562350f702815e556c4ac961dbbaa13": {
       "country": null,
       "confidence": "low",
@@ -1392,6 +1400,14 @@
       "status": "resolved",
       "createdAt": "2026-06-25T17:38:43.083Z",
       "updatedAt": "2026-06-25T17:38:43.083Z"
+    },
+    "ea3dd11669ed9ba4a05a56c9d38bae1a4e01fb71ee617ec173c394b695fcf43c": {
+      "country": null,
+      "confidence": "low",
+      "method": "api",
+      "status": "not_found",
+      "createdAt": "2026-12-10T09:05:36.952Z",
+      "updatedAt": "2026-12-10T09:05:36.952Z"
     },
     "ed198e68586fc0cc7292be5678cbb28abd65f81a6c3b48d9059b4ab55995e846": {
       "country": null,

@@ -20,8 +20,6 @@
       "documentation": 154,
       "other": 3
     },
-    "groupedCount": 7,
-    "groupedRange": "23.7-24.3",
     "contributorAggregates": {
       "sponsorBreakdown": {
         "Automattic": 45,
@@ -87,6 +85,8 @@
         "Unknown": 62
       }
     },
+    "groupedCount": 7,
+    "groupedRange": "23.7-24.3",
     "aiPRs": 653,
     "aiBreakdown": {
       "byTool": {

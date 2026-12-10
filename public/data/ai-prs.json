@@ -1,15 +1,147 @@
 {
   "totals": {
-    "aiPRs": 1421,
-    "nonAgent": 1388,
+    "aiPRs": 1441,
+    "nonAgent": 1408,
     "agent": 33,
     "byTool": {
-      "claude-code": 1199,
-      "copilot": 97,
-      "cursor": 23
+      "claude-code": 1333,
+      "copilot": 102,
+      "cursor": 24
     }
   },
   "prs": [
+    {
+      "number": 88373,
+      "title": "UI: Move JSDoc code examples to Storybook",
+      "url": "https://github.com/WordPress/gutenberg/pull/88373",
+      "author": "ciampo",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-10"
+    },
+    {
+      "number": 88355,
+      "title": "Block List: Clear the block visibility queue after each flush",
+      "url": "https://github.com/WordPress/gutenberg/pull/88355",
+      "author": "draganescu",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-09"
+    },
+    {
+      "number": 88330,
+      "title": "Block Toolbar: Improve the styles when \"Show button text labels\" is on",
+      "url": "https://github.com/WordPress/gutenberg/pull/88330",
+      "author": "t-hamano",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-10"
+    },
+    {
+      "number": 88325,
+      "title": "Paste: Drop empty links from Word headings",
+      "url": "https://github.com/WordPress/gutenberg/pull/88325",
+      "author": "ellatrix",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-09"
+    },
+    {
+      "number": 88318,
+      "title": "Block Manager: Keep the focused block visible below sticky headers and footers",
+      "url": "https://github.com/WordPress/gutenberg/pull/88318",
+      "author": "ciampo",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-09"
+    },
+    {
+      "number": 88278,
+      "title": "Blocks: Allow `__experimentalLabel` to return `RichTextData`",
+      "url": "https://github.com/WordPress/gutenberg/pull/88278",
+      "author": "t-hamano",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-08"
+    },
+    {
+      "number": 88266,
+      "title": "Editor: Remove type casts for useGlobalStyles and setCanvasWidth",
+      "url": "https://github.com/WordPress/gutenberg/pull/88266",
+      "author": "t-hamano",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-08"
+    },
+    {
+      "number": 88262,
+      "title": "Core Data: Remove `as unknown as` casts for the store and keyless records",
+      "url": "https://github.com/WordPress/gutenberg/pull/88262",
+      "author": "t-hamano",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-08"
+    },
+    {
+      "number": 88226,
+      "title": "Block Toolbar: Use a stroke token for the parent selector dot",
+      "url": "https://github.com/WordPress/gutenberg/pull/88226",
+      "author": "t-hamano",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-10"
+    },
+    {
+      "number": 88198,
+      "title": "Home Link: Show \"Home\" as the label placeholder instead of unsaved label text",
+      "url": "https://github.com/WordPress/gutenberg/pull/88198",
+      "author": "hbhalodia",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-09"
+    },
+    {
+      "number": 88191,
+      "title": "Error Messages: Revise guidance on displaying errors",
+      "url": "https://github.com/WordPress/gutenberg/pull/88191",
+      "author": "jameskoster",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-09"
+    },
     {
       "number": 88154,
       "title": "Blocks: Fix types to remove casts in block-library",
@@ -83,6 +215,18 @@
       "mergedAt": "2026-12-07"
     },
     {
+      "number": 88045,
+      "title": "AnglePickerControl: Improve indicator contrast",
+      "url": "https://github.com/WordPress/gutenberg/pull/88045",
+      "author": "t-hamano",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-09"
+    },
+    {
       "number": 88039,
       "title": "Core Data: Stop exposing PrivateEntityProvider as a public export",
       "url": "https://github.com/WordPress/gutenberg/pull/88039",
@@ -93,6 +237,18 @@
       ],
       "detectedVia": "commit",
       "mergedAt": "2026-12-05"
+    },
+    {
+      "number": 88033,
+      "title": "Site Editor: Keep the focused sidebar item visible below the title",
+      "url": "https://github.com/WordPress/gutenberg/pull/88033",
+      "author": "ciampo",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-08"
     },
     {
       "number": 87999,
@@ -153,6 +309,18 @@
       ],
       "detectedVia": "body",
       "mergedAt": "2026-12-04"
+    },
+    {
+      "number": 87983,
+      "title": "Navigation: Fix the placeholder's \"Create new Menu\" and the menu selector's labels",
+      "url": "https://github.com/WordPress/gutenberg/pull/87983",
+      "author": "Razepriv",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-09"
     },
     {
       "number": 87973,
@@ -309,6 +477,18 @@
       ],
       "detectedVia": "commit",
       "mergedAt": "2026-12-04"
+    },
+    {
+      "number": 87910,
+      "title": "Block List: Render the ancestors of the selected block synchronously",
+      "url": "https://github.com/WordPress/gutenberg/pull/87910",
+      "author": "draganescu",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-09"
     },
     {
       "number": 87894,
@@ -645,6 +825,18 @@
       ],
       "detectedVia": "body",
       "mergedAt": "2026-12-01"
+    },
+    {
+      "number": 87722,
+      "title": "Rich text: Insert a line break on Shift+Enter in Safari on macOS",
+      "url": "https://github.com/WordPress/gutenberg/pull/87722",
+      "author": "ellatrix",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-09"
     },
     {
       "number": 87721,
@@ -2365,6 +2557,19 @@
       "mergedAt": "2026-11-12"
     },
     {
+      "number": 86685,
+      "title": "Export Theme: Include Font Library fonts used by the theme",
+      "url": "https://github.com/WordPress/gutenberg/pull/86685",
+      "author": "mikachan",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code",
+        "copilot"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-08"
+    },
+    {
       "number": 86678,
       "title": "Switch, FormToggle: Light thumb with sliding 1 and 0 track labels",
       "url": "https://github.com/WordPress/gutenberg/pull/86678",
@@ -2375,6 +2580,18 @@
       ],
       "detectedVia": "body",
       "mergedAt": "2026-11-18"
+    },
+    {
+      "number": 86676,
+      "title": "UI: Add Item",
+      "url": "https://github.com/WordPress/gutenberg/pull/86676",
+      "author": "jasmussen",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-09"
     },
     {
       "number": 86667,
@@ -2807,6 +3024,18 @@
       ],
       "detectedVia": "body",
       "mergedAt": "2026-11-05"
+    },
+    {
+      "number": 86335,
+      "title": "Block editor: Show the write_your_story text in an empty post again",
+      "url": "https://github.com/WordPress/gutenberg/pull/86335",
+      "author": "ellatrix",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-09"
     },
     {
       "number": 86334,
@@ -17057,6 +17286,18 @@
       ],
       "detectedVia": "body",
       "mergedAt": "2026-12-03"
+    },
+    {
+      "number": 60559,
+      "title": "Block: reduce fn executions in selector",
+      "url": "https://github.com/WordPress/gutenberg/pull/60559",
+      "author": "ellatrix",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-09"
     },
     {
       "number": 31804,
