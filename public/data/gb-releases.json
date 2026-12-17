@@ -1229,13 +1229,13 @@
       "sanketio",
       "vedant-ere"
     ],
-    "aiPRs": 32,
+    "aiPRs": 30,
     "aiBreakdown": {
       "byTool": {
-        "claude-code": 30,
+        "claude-code": 28,
         "cursor": 2
       },
-      "nonAgent": 32,
+      "nonAgent": 30,
       "agent": 0
     }
   },
@@ -1662,14 +1662,14 @@
       "milindmore22",
       "pranjal1423"
     ],
-    "aiPRs": 53,
+    "aiPRs": 51,
     "aiBreakdown": {
       "byTool": {
-        "claude-code": 48,
+        "claude-code": 46,
         "cursor": 3,
         "copilot": 3
       },
-      "nonAgent": 53,
+      "nonAgent": 51,
       "agent": 0
     }
   },
@@ -2217,14 +2217,14 @@
       "danluu",
       "vishnucmsminds"
     ],
-    "aiPRs": 27,
+    "aiPRs": 26,
     "aiBreakdown": {
       "byTool": {
-        "claude-code": 20,
+        "claude-code": 19,
         "copilot": 6,
         "cursor": 2
       },
-      "nonAgent": 27,
+      "nonAgent": 26,
       "agent": 0
     }
   },
@@ -3063,14 +3063,14 @@
       "marianne380",
       "swoyamjeetcodes"
     ],
-    "aiPRs": 35,
+    "aiPRs": 34,
     "aiBreakdown": {
       "byTool": {
-        "claude-code": 21,
+        "claude-code": 20,
         "copilot": 13,
         "cursor": 2
       },
-      "nonAgent": 29,
+      "nonAgent": 28,
       "agent": 6
     }
   },
@@ -3205,13 +3205,13 @@
       "swanand01",
       "swoyamjeetcodes"
     ],
-    "aiPRs": 16,
+    "aiPRs": 11,
     "aiBreakdown": {
       "byTool": {
-        "claude-code": 11,
+        "claude-code": 6,
         "copilot": 6
       },
-      "nonAgent": 13,
+      "nonAgent": 8,
       "agent": 3
     }
   },
@@ -3386,13 +3386,13 @@
       "saranshsinhaa",
       "umeraghori"
     ],
-    "aiPRs": 10,
+    "aiPRs": 9,
     "aiBreakdown": {
       "byTool": {
-        "claude-code": 7,
+        "claude-code": 6,
         "copilot": 3
       },
-      "nonAgent": 8,
+      "nonAgent": 7,
       "agent": 2
     }
   },

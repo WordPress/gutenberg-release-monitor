@@ -87,14 +87,14 @@
     },
     "groupedCount": 7,
     "groupedRange": "23.7-24.3",
-    "aiPRs": 653,
+    "aiPRs": 651,
     "aiBreakdown": {
       "byTool": {
-        "claude-code": 635,
+        "claude-code": 633,
         "copilot": 15,
         "cursor": 7
       },
-      "nonAgent": 652,
+      "nonAgent": 650,
       "agent": 1
     }
   },
@@ -189,14 +189,14 @@
     },
     "groupedCount": 10,
     "groupedRange": "22.7-23.6",
-    "aiPRs": 274,
+    "aiPRs": 271,
     "aiBreakdown": {
       "byTool": {
-        "claude-code": 236,
+        "claude-code": 233,
         "cursor": 11,
         "copilot": 36
       },
-      "nonAgent": 270,
+      "nonAgent": 267,
       "agent": 4
     }
   },
@@ -290,14 +290,14 @@
     },
     "groupedCount": 7,
     "groupedRange": "22.0-22.6",
-    "aiPRs": 80,
+    "aiPRs": 73,
     "aiBreakdown": {
       "byTool": {
-        "claude-code": 40,
+        "claude-code": 33,
         "copilot": 40,
         "cursor": 2
       },
-      "nonAgent": 53,
+      "nonAgent": 46,
       "agent": 27
     }
   },

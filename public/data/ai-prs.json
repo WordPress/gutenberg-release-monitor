@@ -1,15 +1,291 @@
 {
   "totals": {
-    "aiPRs": 1441,
-    "nonAgent": 1408,
+    "aiPRs": 1468,
+    "nonAgent": 1435,
     "agent": 33,
     "byTool": {
-      "claude-code": 1333,
+      "claude-code": 1321,
       "copilot": 102,
       "cursor": 24
     }
   },
   "prs": [
+    {
+      "number": 88685,
+      "title": "E2E: Delete template parts before switching away from emptytheme",
+      "url": "https://github.com/WordPress/gutenberg/pull/88685",
+      "author": "ciampo",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "number": 88680,
+      "title": "Admin color schemes: Match the admin menu and admin bar to the site editor",
+      "url": "https://github.com/WordPress/gutenberg/pull/88680",
+      "author": "ciampo",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "number": 88677,
+      "title": "Duotone: Keep the block's other colors when set from the Filters panel",
+      "url": "https://github.com/WordPress/gutenberg/pull/88677",
+      "author": "MaggieCabrera",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "number": 88652,
+      "title": "Global Styles UI: Add a Storybook story for the color variation picker",
+      "url": "https://github.com/WordPress/gutenberg/pull/88652",
+      "author": "jeryj",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "number": 88628,
+      "title": "Latest Posts: Keep lazy-loaded featured images at their real size",
+      "url": "https://github.com/WordPress/gutenberg/pull/88628",
+      "author": "mmtr",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-16"
+    },
+    {
+      "number": 88617,
+      "title": "Navigation: Share the permission message between the snackbar and the List View tab",
+      "url": "https://github.com/WordPress/gutenberg/pull/88617",
+      "author": "scruffian",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-15"
+    },
+    {
+      "number": 88613,
+      "title": "Docs: Note pointer carry-over in Browser Mode style tests",
+      "url": "https://github.com/WordPress/gutenberg/pull/88613",
+      "author": "ciampo",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-15"
+    },
+    {
+      "number": 88595,
+      "title": "Global Styles UI: Choose a style variation with Space",
+      "url": "https://github.com/WordPress/gutenberg/pull/88595",
+      "author": "jeryj",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-15"
+    },
+    {
+      "number": 88574,
+      "title": "Block Editor: Remove Safari-only transparent ::selection rule",
+      "url": "https://github.com/WordPress/gutenberg/pull/88574",
+      "author": "bjhomer",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-14"
+    },
+    {
+      "number": 88543,
+      "title": "Update WordPress Studio links to wordpress.studio",
+      "url": "https://github.com/WordPress/gutenberg/pull/88543",
+      "author": "ndiego",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-14"
+    },
+    {
+      "number": 88521,
+      "title": "Term Count: Rename block title to \"Term Post Count\"",
+      "url": "https://github.com/WordPress/gutenberg/pull/88521",
+      "author": "adamsilverstein",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-12"
+    },
+    {
+      "number": 88519,
+      "title": "Image: Show the overridden image in the lightbox",
+      "url": "https://github.com/WordPress/gutenberg/pull/88519",
+      "author": "ellatrix",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-14"
+    },
+    {
+      "number": 88516,
+      "title": "Link: Show why creating a page failed",
+      "url": "https://github.com/WordPress/gutenberg/pull/88516",
+      "author": "ellatrix",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-11"
+    },
+    {
+      "number": 88499,
+      "title": "URL: Don't throw in getQueryArgs() when a key is used both as a plain value and with brackets",
+      "url": "https://github.com/WordPress/gutenberg/pull/88499",
+      "author": "hbhalodia",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-14"
+    },
+    {
+      "number": 88488,
+      "title": "Navigation overlay patterns: Use a paragraph for the site title",
+      "url": "https://github.com/WordPress/gutenberg/pull/88488",
+      "author": "MaggieCabrera",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-11"
+    },
+    {
+      "number": 88483,
+      "title": "RichText: Don't run input rules in code",
+      "url": "https://github.com/WordPress/gutenberg/pull/88483",
+      "author": "ellatrix",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-11"
+    },
+    {
+      "number": 88472,
+      "title": "Post slug: Link the permalink to the post URL so drafts don't 404",
+      "url": "https://github.com/WordPress/gutenberg/pull/88472",
+      "author": "NoumaanAhamed",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-11"
+    },
+    {
+      "number": 88463,
+      "title": "Release: Use the printing press app token for npm releases from old `wp/x.y` branches",
+      "url": "https://github.com/WordPress/gutenberg/pull/88463",
+      "author": "desrosj",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-10"
+    },
+    {
+      "number": 88440,
+      "title": "Cover: add \"Insert from URL\" for the background media",
+      "url": "https://github.com/WordPress/gutenberg/pull/88440",
+      "author": "scruffian",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-11"
+    },
+    {
+      "number": 88438,
+      "title": "Release: Push WordPress package release commits to a intermediary branch first",
+      "url": "https://github.com/WordPress/gutenberg/pull/88438",
+      "author": "desrosj",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-10"
+    },
+    {
+      "number": 88428,
+      "title": "E2E: Scope the undo race setup to the test that pins it",
+      "url": "https://github.com/WordPress/gutenberg/pull/88428",
+      "author": "draganescu",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-10"
+    },
+    {
+      "number": 88408,
+      "title": "Navigation Link: Only fall back to `type` for term links without a `kind`",
+      "url": "https://github.com/WordPress/gutenberg/pull/88408",
+      "author": "getdave",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-10"
+    },
+    {
+      "number": 88382,
+      "title": "UI: Item: Refine the row layout",
+      "url": "https://github.com/WordPress/gutenberg/pull/88382",
+      "author": "ciampo",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-10"
+    },
     {
       "number": 88373,
       "title": "UI: Move JSDoc code examples to Storybook",
@@ -33,6 +309,18 @@
       ],
       "detectedVia": "commit",
       "mergedAt": "2026-12-09"
+    },
+    {
+      "number": 88354,
+      "title": "Navigation Link: Don't render links to deleted terms on the front end",
+      "url": "https://github.com/WordPress/gutenberg/pull/88354",
+      "author": "draganescu",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-10"
     },
     {
       "number": 88330,
@@ -225,6 +513,18 @@
       ],
       "detectedVia": "commit",
       "mergedAt": "2026-12-09"
+    },
+    {
+      "number": 88043,
+      "title": "Components: Show CircularOptionPicker swatch colors in forced colors mode",
+      "url": "https://github.com/WordPress/gutenberg/pull/88043",
+      "author": "t-hamano",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-12"
     },
     {
       "number": 88039,
@@ -455,6 +755,18 @@
       "mergedAt": "2026-12-03"
     },
     {
+      "number": 87916,
+      "title": "A11y: Keep text that only looks like an HTML tag in speak()",
+      "url": "https://github.com/WordPress/gutenberg/pull/87916",
+      "author": "ciampo",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-10"
+    },
+    {
       "number": 87915,
       "title": "Theme: Add DEFAULT_THEME_SETTINGS export",
       "url": "https://github.com/WordPress/gutenberg/pull/87915",
@@ -489,6 +801,18 @@
       ],
       "detectedVia": "commit",
       "mergedAt": "2026-12-09"
+    },
+    {
+      "number": 87895,
+      "title": "DataViews: Show grid selection as a card background",
+      "url": "https://github.com/WordPress/gutenberg/pull/87895",
+      "author": "ciampo",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-10"
     },
     {
       "number": 87894,
@@ -707,6 +1031,18 @@
       "mergedAt": "2026-12-02"
     },
     {
+      "number": 87811,
+      "title": "Navigation Submenu: Wrap inner blocks that aren't list items in an <li>",
+      "url": "https://github.com/WordPress/gutenberg/pull/87811",
+      "author": "hbhalodia",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-16"
+    },
+    {
       "number": 87805,
       "title": "Remove fabiankaegy from CODEOWNERS",
       "url": "https://github.com/WordPress/gutenberg/pull/87805",
@@ -765,6 +1101,18 @@
       ],
       "detectedVia": "body",
       "mergedAt": "2026-12-03"
+    },
+    {
+      "number": 87767,
+      "title": "Block Bindings: Give a bound block back its own inner blocks after it renders",
+      "url": "https://github.com/WordPress/gutenberg/pull/87767",
+      "author": "cbravobernal",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-11"
     },
     {
       "number": 87754,
@@ -1247,6 +1595,18 @@
       "mergedAt": "2026-11-26"
     },
     {
+      "number": 87413,
+      "title": "Core Data: Keep redo history when undoing past the first level",
+      "url": "https://github.com/WordPress/gutenberg/pull/87413",
+      "author": "scruffian",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-10"
+    },
+    {
       "number": 87406,
       "title": "DOM: Share CSS transform geometry across editor and components",
       "url": "https://github.com/WordPress/gutenberg/pull/87406",
@@ -1534,6 +1894,18 @@
       ],
       "detectedVia": "body",
       "mergedAt": "2026-11-24"
+    },
+    {
+      "number": 87262,
+      "title": "Increase Navigation dropdown z-index so it appears on top of sticky elements",
+      "url": "https://github.com/WordPress/gutenberg/pull/87262",
+      "author": "Aljullu",
+      "mode": "non-agent",
+      "tools": [
+        "copilot"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-17"
     },
     {
       "number": 87259,
@@ -2173,6 +2545,42 @@
       "mergedAt": "2026-11-17"
     },
     {
+      "number": 86957,
+      "title": "Navigation: Keep the block gap between read-only menu items",
+      "url": "https://github.com/WordPress/gutenberg/pull/86957",
+      "author": "getdave",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-15"
+    },
+    {
+      "number": 86952,
+      "title": "Navigation: Show a read-only Navigation block to users who cannot edit the menu",
+      "url": "https://github.com/WordPress/gutenberg/pull/86952",
+      "author": "getdave",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "body",
+      "mergedAt": "2026-12-15"
+    },
+    {
+      "number": 86944,
+      "title": "E2E Test Utils: Let createNavigationMenu set a slug",
+      "url": "https://github.com/WordPress/gutenberg/pull/86944",
+      "author": "getdave",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-10"
+    },
+    {
       "number": 86932,
       "title": "DataViews: Move bulk selection focus only on request from an interaction",
       "url": "https://github.com/WordPress/gutenberg/pull/86932",
@@ -2267,6 +2675,18 @@
       ],
       "detectedVia": "body",
       "mergedAt": "2026-11-18"
+    },
+    {
+      "number": 86890,
+      "title": "UI: Add a pointer-only Knob dial",
+      "url": "https://github.com/WordPress/gutenberg/pull/86890",
+      "author": "ciampo",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-11"
     },
     {
       "number": 86856,
@@ -2880,6 +3300,19 @@
       ],
       "detectedVia": "commit",
       "mergedAt": "2026-12-02"
+    },
+    {
+      "number": 86473,
+      "title": "Distraction free: hide the empty block inserter",
+      "url": "https://github.com/WordPress/gutenberg/pull/86473",
+      "author": "draganescu",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code",
+        "copilot"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-10"
     },
     {
       "number": 86470,
@@ -7009,6 +7442,18 @@
       ],
       "detectedVia": "commit",
       "mergedAt": "2026-10-15"
+    },
+    {
+      "number": 84815,
+      "title": "Styles: Open the Style Book by default when entering a section",
+      "url": "https://github.com/WordPress/gutenberg/pull/84815",
+      "author": "dhananjaykuber",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-15"
     },
     {
       "number": 84799,
@@ -12511,54 +12956,6 @@
       "mergedAt": "2026-07-22"
     },
     {
-      "number": 80474,
-      "title": "Components: migrate SearchControl to SCSS module",
-      "url": "https://github.com/WordPress/gutenberg/pull/80474",
-      "author": "im3dabasia",
-      "mode": "non-agent",
-      "tools": [
-        "claude-code"
-      ],
-      "detectedVia": "body",
-      "mergedAt": "2026-07-21"
-    },
-    {
-      "number": 80473,
-      "title": "Components: migrate GradientPicker, ColorPalette to SCSS module",
-      "url": "https://github.com/WordPress/gutenberg/pull/80473",
-      "author": "im3dabasia",
-      "mode": "non-agent",
-      "tools": [
-        "claude-code"
-      ],
-      "detectedVia": "body",
-      "mergedAt": "2026-08-24"
-    },
-    {
-      "number": 80472,
-      "title": "Components: migrate FormTokenField to SCSS module",
-      "url": "https://github.com/WordPress/gutenberg/pull/80472",
-      "author": "im3dabasia",
-      "mode": "non-agent",
-      "tools": [
-        "claude-code"
-      ],
-      "detectedVia": "body",
-      "mergedAt": "2026-07-22"
-    },
-    {
-      "number": 80471,
-      "title": "Components: migrate ComboboxControl to SCSS module",
-      "url": "https://github.com/WordPress/gutenberg/pull/80471",
-      "author": "im3dabasia",
-      "mode": "non-agent",
-      "tools": [
-        "claude-code"
-      ],
-      "detectedVia": "body",
-      "mergedAt": "2026-08-21"
-    },
-    {
       "number": 80469,
       "title": "Move real-time collaboration code to lib/experimental/collaboration",
       "url": "https://github.com/WordPress/gutenberg/pull/80469",
@@ -14123,18 +14520,6 @@
       "mergedAt": "2026-05-07"
     },
     {
-      "number": 78064,
-      "title": "Image block: Add \"Mark as decorative\" toggle for accessibility",
-      "url": "https://github.com/WordPress/gutenberg/pull/78064",
-      "author": "SteveJonesDev",
-      "mode": "non-agent",
-      "tools": [
-        "claude-code"
-      ],
-      "detectedVia": "body",
-      "mergedAt": "2026-05-19"
-    },
-    {
       "number": 78058,
       "title": "Content types: flush rewrite rules on rewrite-impacting changes",
       "url": "https://github.com/WordPress/gutenberg/pull/78058",
@@ -15070,6 +15455,18 @@
       ],
       "detectedVia": "commit",
       "mergedAt": "2026-03-31"
+    },
+    {
+      "number": 76688,
+      "title": "Navigation: Fix homepage badge incorrectly shown for draft pages",
+      "url": "https://github.com/WordPress/gutenberg/pull/76688",
+      "author": "getdave",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-15"
     },
     {
       "number": 76648,
@@ -16179,18 +16576,6 @@
       "mergedAt": "2026-05-14"
     },
     {
-      "number": 75132,
-      "title": "Pullquote: Fix deprecated block validation when anchor/id attribute is present",
-      "url": "https://github.com/WordPress/gutenberg/pull/75132",
-      "author": "ellatrix",
-      "mode": "non-agent",
-      "tools": [
-        "claude-code"
-      ],
-      "detectedVia": "body",
-      "mergedAt": "2026-02-02"
-    },
-    {
       "number": 75121,
       "title": "Integrate Resizable Editor with Device Preview and add Responsive editing",
       "url": "https://github.com/WordPress/gutenberg/pull/75121",
@@ -16215,18 +16600,6 @@
       "mergedAt": "2026-04-09"
     },
     {
-      "number": 75093,
-      "title": "DataViews: Add onReset prop for view persistence reset",
-      "url": "https://github.com/WordPress/gutenberg/pull/75093",
-      "author": "youknowriad",
-      "mode": "non-agent",
-      "tools": [
-        "claude-code"
-      ],
-      "detectedVia": "body",
-      "mergedAt": "2026-02-09"
-    },
-    {
       "number": 75081,
       "title": "Add AVIF, WebP and MozJPEG output encoding support ",
       "url": "https://github.com/WordPress/gutenberg/pull/75081",
@@ -16239,18 +16612,6 @@
       "mergedAt": "2026-02-15"
     },
     {
-      "number": 75079,
-      "title": "Add AVIF, WebP and MozJPEG output encoding support",
-      "url": "https://github.com/WordPress/gutenberg/pull/75079",
-      "author": "adamsilverstein",
-      "mode": "non-agent",
-      "tools": [
-        "claude-code"
-      ],
-      "detectedVia": "body",
-      "mergedAt": "2026-01-30"
-    },
-    {
       "number": 75057,
       "title": "wp-env: Fix mixed runtime detection issues",
       "url": "https://github.com/WordPress/gutenberg/pull/75057",
@@ -16260,18 +16621,6 @@
         "claude-code"
       ],
       "detectedVia": "commit",
-      "mergedAt": "2026-01-30"
-    },
-    {
-      "number": 75045,
-      "title": "wp-env: Add cleanup command and force flag",
-      "url": "https://github.com/WordPress/gutenberg/pull/75045",
-      "author": "youknowriad",
-      "mode": "non-agent",
-      "tools": [
-        "claude-code"
-      ],
-      "detectedVia": "body",
       "mergedAt": "2026-01-30"
     },
     {
@@ -16420,18 +16769,6 @@
       "mergedAt": "2026-06-07"
     },
     {
-      "number": 74867,
-      "title": "Route: Add notFound to public API and add route validation",
-      "url": "https://github.com/WordPress/gutenberg/pull/74867",
-      "author": "youknowriad",
-      "mode": "non-agent",
-      "tools": [
-        "claude-code"
-      ],
-      "detectedVia": "body",
-      "mergedAt": "2026-01-23"
-    },
-    {
       "number": 74866,
       "title": "Latest Posts: Parse blocks in full content display",
       "url": "https://github.com/WordPress/gutenberg/pull/74866",
@@ -16554,18 +16891,6 @@
       "mergedAt": "2026-01-15"
     },
     {
-      "number": 74609,
-      "title": "wp-env: Add experimental WordPress Playground runtime support",
-      "url": "https://github.com/WordPress/gutenberg/pull/74609",
-      "author": "youknowriad",
-      "mode": "non-agent",
-      "tools": [
-        "claude-code"
-      ],
-      "detectedVia": "body",
-      "mergedAt": "2026-01-28"
-    },
-    {
       "number": 74566,
       "title": "Create sub-sized images",
       "url": "https://github.com/WordPress/gutenberg/pull/74566",
@@ -16588,18 +16913,6 @@
       ],
       "detectedVia": "commit",
       "mergedAt": "2026-01-12"
-    },
-    {
-      "number": 74490,
-      "title": "Improve wp-build generated PHP files with proper prefixing and naming",
-      "url": "https://github.com/WordPress/gutenberg/pull/74490",
-      "author": "youknowriad",
-      "mode": "non-agent",
-      "tools": [
-        "claude-code"
-      ],
-      "detectedVia": "body",
-      "mergedAt": "2026-01-15"
     },
     {
       "number": 74461,
@@ -17298,6 +17611,18 @@
       ],
       "detectedVia": "body",
       "mergedAt": "2026-12-09"
+    },
+    {
+      "number": 54948,
+      "title": "Theme slug injection: Make the function recursive",
+      "url": "https://github.com/WordPress/gutenberg/pull/54948",
+      "author": "scruffian",
+      "mode": "non-agent",
+      "tools": [
+        "claude-code"
+      ],
+      "detectedVia": "commit",
+      "mergedAt": "2026-12-10"
     },
     {
       "number": 31804,
